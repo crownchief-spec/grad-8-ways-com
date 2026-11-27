@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下自然又有故事感的畢業照嗎？
 ctaText: 我們擅長結合校園日常、戶外草地外景與家庭合影，搭配客製化主題設計，讓每一位孩子的畢業照都不只是一張照片，而是一段關於成長與夢想的故事。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

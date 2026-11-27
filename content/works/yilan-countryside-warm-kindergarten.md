@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下自然又充滿回憶的畢業照嗎？
 ctaText: 我們擅長以自然互動的方式拍攝幼兒園畢業照，結合戶外草地、校園情境與家庭合影，讓每個孩子都能留下最真實的畢業回憶。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

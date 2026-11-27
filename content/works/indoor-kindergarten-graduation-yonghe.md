@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下自然又充滿回憶的畢業照嗎？
 ctaText: 即使校園以全室內空間為主，我們也能運用閱讀區、教具區與活動空間，以專業的攝影思考完成自然生動、具校園特色的畢業照，讓學校與家長都滿意。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子與家庭留下不一樣的畢業紀念嗎？
 ctaText: 我們能配合家長或園所規劃的主題行程，在露營、旅遊等情境中拍攝自然生動的畢業照與家庭合照，歡迎與我們討論。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

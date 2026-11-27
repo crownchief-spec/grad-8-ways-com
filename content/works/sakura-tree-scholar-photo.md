@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下有校園特色又充滿回憶的畢業照嗎？
 ctaText: 我們擅長結合校園情境、戶外景致與家庭合影，從牽手上學到櫻花樹學士照，讓每一張照片都說出屬於孩子與學校的故事。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

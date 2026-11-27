@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為大型園所規劃從容又完整的畢業照方案嗎？
 ctaText: 我們熟悉大規模幼兒園的拍攝節奏，能配合校園空間與天數規劃，從正式學士照、校園情境到戶外草地小組照，讓每個孩子都在輕鬆的步調中留下專屬的畢業回憶。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

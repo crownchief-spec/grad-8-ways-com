@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下戶外與校園情境並重的畢業照嗎？
 ctaText: 我們擅長結合公園外景與校園特色課程情境，從草地奔跑、湖畔玩樂到烹飪實作，讓畢業照不只正式，更完整記錄孩子在園所裡的學習與笑容。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:

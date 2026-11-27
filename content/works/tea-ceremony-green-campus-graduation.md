@@ -16,8 +16,8 @@ noExcerpt: true
 useMasonry: true
 ctaTitle: 想為孩子留下自然又有文化氛圍的畢業照嗎？
 ctaText: 我們能配合園所的特色課程與校園環境，以專業攝影捕捉孩子自然生動的瞬間，無論是茶道情境、綠意戶外或學士服照，都歡迎與我們討論。
-ctaButton1Text: 加入 Line 詢問拍攝方案
-ctaButton1Url: https://line.me/ti/p/~0911252302
+ctaButton1Text: 加入 LINE 官方帳號 詢問拍攝方案
+ctaButton1Url: https://line.me/R/ti/p/@281uducw
 ctaButton2Text: 查看更多畢業照拍攝案例
 ctaButton2Url: /pages/works.html
 galleryAltTemplates:
