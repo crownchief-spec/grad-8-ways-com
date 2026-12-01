@@ -69,8 +69,8 @@
 
     <rect x="24" y="694" width="1152" height="130" fill="#eef4eb"/>
     <text class="row-title" x="52" y="742">紀念冊完整服務</text>
-    <text class="row-sub" x="52" y="778">實體＋數位翻頁＋挑片／文字</text>
-    <text class="row-sub" x="52" y="808">排版校稿＋學生專屬頁面</text>
+    <text class="row-sub" x="52" y="778">實體相本＋數位翻頁</text>
+    <text class="row-sub" x="52" y="808">預選排版校稿＋專屬頁面</text>
 
     <g>
       <circle cx="462" cy="239" r="27" fill="#6f8068"/><text class="check" x="462" y="255">✓</text>
