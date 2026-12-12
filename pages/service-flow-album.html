@@ -116,7 +116,7 @@
     }
     .album-layout thead th { background: var(--phase-shell); }
     .album-layout th:first-child {
-      width: 5.5em;
+      width: 6em;
       white-space: nowrap;
     }
     .album-layout tr > :last-child {
@@ -126,6 +126,17 @@
       text-align: center;
       white-space: nowrap;
     }
+    .album-layout tbody tr > * { background: #fffdf7; }
+    .album-layout tbody tr.album-page-common > * { background: #e6efdf; }
+    .album-page-label {
+      display: block;
+      margin-top: 3px;
+      color: #3d542e;
+      font-size: .875rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .album-page-explanation { margin-top: 8px; }
     .album-layout td small {
       display: block;
       margin-top: 2px;
@@ -276,7 +287,7 @@
       }
       .album-shoot-order strong { text-wrap: balance; }
       .album-layout th, .album-layout td { padding: 8px 6px; }
-      .album-layout th:first-child { width: 4.75em; }
+      .album-layout th:first-child { width: 5.6em; }
       .album-layout tr > :last-child { width: 4em; }
     }
   </style>
@@ -306,40 +317,41 @@
             <h2>確認畢業紀念冊的固定版型</h2>
             <p class="album-spec">直式 A4・內頁 <strong>24 面</strong>・<strong>12 個跨頁</strong></p>
             <p class="album-detail">跨頁是攤開相本時看到的左右兩面，封面與封底另外計算。攝影團隊依下表準備入冊照片。</p>
+            <p class="album-detail album-page-explanation"><strong>共同頁面</strong>是全班內容都相同的頁面；<strong>個人頁面</strong>是每位學生內容不同的頁面。以下共同頁面會加註「（共同頁面）」並以綠色底色區分，其餘未標註的就是個人頁面。共同內頁共 <strong>12 面</strong>（1–6 面、15–20 面），封底為共同頁面，另行計算。</p>
 
             <div class="album-table-grid">
-              <table class="album-layout" aria-label="封面與第 1 至 12 頁">
+              <table class="album-layout" aria-label="封面與第 1 至 12 面">
                 <thead>
                   <tr>
-                    <th scope="col">頁面</th>
+                    <th scope="col">面次</th>
                     <th scope="col">入冊內容</th>
                     <th scope="col">張數</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr><th scope="row">封面</th><td>個人學士服全身照</td><td>1 張</td></tr>
-                  <tr><th scope="row">1–2 頁</th><td>大合照（服裝 1）</td><td>2 張</td></tr>
-                  <tr><th scope="row">3–4 頁</th><td>大合照（服裝 2）</td><td>2 張</td></tr>
-                  <tr><th scope="row">5–6 頁</th><td>芳名錄與老師<small>請提供學生姓名與老師照片。人數較少且版面有空間時，可加放老師的話。</small></td><td>依人數</td></tr>
-                  <tr><th scope="row">7–8 頁</th><td>個人學士服照</td><td>3 張</td></tr>
-                  <tr><th scope="row">9–10 頁</th><td>個人學士服照</td><td>3 張</td></tr>
-                  <tr><th scope="row">11–12 頁</th><td>個人便服照</td><td>3 張</td></tr>
+                  <tr class="album-page-common"><th scope="row">1–2 面<span class="album-page-label">（共同頁面）</span></th><td>大合照（服裝 1）</td><td>2 張</td></tr>
+                  <tr class="album-page-common"><th scope="row">3–4 面<span class="album-page-label">（共同頁面）</span></th><td>大合照（服裝 2）</td><td>2 張</td></tr>
+                  <tr class="album-page-common"><th scope="row">5–6 面<span class="album-page-label">（共同頁面）</span></th><td>芳名錄與老師<small>請提供學生姓名與老師照片。人數較少且版面有空間時，可加放老師的話。</small></td><td>依人數</td></tr>
+                  <tr><th scope="row">7–8 面</th><td>個人學士服照</td><td>3 張</td></tr>
+                  <tr><th scope="row">9–10 面</th><td>個人學士服照</td><td>3 張</td></tr>
+                  <tr><th scope="row">11–12 面</th><td>個人便服照</td><td>3 張</td></tr>
                 </tbody>
               </table>
-              <table class="album-layout" aria-label="第 13 至 24 頁與封底">
+              <table class="album-layout" aria-label="第 13 至 24 面與封底">
                 <thead>
                   <tr>
-                    <th scope="col">頁面</th>
+                    <th scope="col">面次</th>
                     <th scope="col">入冊內容</th>
                     <th scope="col">張數</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">13–14 頁</th><td>個人便服照</td><td>3 張</td></tr>
-                  <tr><th scope="row">15–20 頁</th><td>全班小組照（每一組都會收錄）</td><td>12 張</td></tr>
-                  <tr><th scope="row">21–22 頁</th><td>工作照與上課照（方案三、四）<small>方案一、二可由園方或家長提供自選照片，如家庭生活照或校園生活照。</small></td><td>4 張</td></tr>
-                  <tr><th scope="row">23–24 頁</th><td>家庭生活照<small>有安排家庭照拍攝時，使用當天的照片。未安排時，由家長提供原始檔。</small></td><td>4 張</td></tr>
-                  <tr><th scope="row">封底</th><td>大合照（服裝 2）</td><td>1 張</td></tr>
+                  <tr><th scope="row">13–14 面</th><td>個人便服照</td><td>3 張</td></tr>
+                  <tr class="album-page-common"><th scope="row">15–20 面<span class="album-page-label">（共同頁面）</span></th><td>全班小組照（每一組都會收錄）</td><td>12 張</td></tr>
+                  <tr><th scope="row">21–22 面</th><td>工作照與上課照（方案三、四）<small>方案一、二可由園方或家長提供自選照片，如家庭生活照或校園生活照。</small></td><td>4 張</td></tr>
+                  <tr><th scope="row">23–24 面</th><td>家庭生活照<small>有安排家庭照拍攝時，使用當天的照片。未安排時，由家長提供原始檔。</small></td><td>4 張</td></tr>
+                  <tr class="album-page-common"><th scope="row">封底<span class="album-page-label">（共同頁面）</span></th><td>大合照（服裝 2）</td><td>1 張</td></tr>
                 </tbody>
               </table>
             </div>
