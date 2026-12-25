@@ -228,3 +228,9 @@ author: "小巴老師攝影團隊"
 ---
 
 *本文由小巴老師攝影團隊整理，以台灣幼兒園畢業典禮實務為情境。若您的園所正在規劃畢業典禮並考慮攝影紀錄，歡迎透過網站進一步了解我們的畢業典禮攝影服務與流程配合方式。*
+
+## 延伸閱讀：實際作品與攝影服務
+
+- [畢業典禮紀錄與影片作品](/pages/graduation-ceremony-portfolio)
+- [畢業典禮拍攝流程與注意事項](/pages/graduation-ceremony-guide)
+- [畢業典禮攝影服務](/pages/graduation-ceremony)

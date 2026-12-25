@@ -214,3 +214,9 @@ author: "小巴老師攝影團隊"
 ---
 
 *本文由小巴老師攝影團隊整理，以台灣幼兒園畢業照實務與文化脈絡為情境。若您的園所正在規劃畢業照並希望兼顧儀式感與自然風格，歡迎透過網站作品集與服務介紹進一步了解我們的拍攝方式。*
+
+## 延伸閱讀：實際作品與攝影服務
+
+- [路易莎咖啡幼兒園畢業照：學士服、便服與咖啡店外景](/pages/work/louisa-coffee-kindergarten-graduation)
+- [露營畢業照：家庭與師生合照](/pages/work/family-camping-graduation)
+- [自然活潑畢業照攝影風格](/pages/graduation-photo-natural-style)
