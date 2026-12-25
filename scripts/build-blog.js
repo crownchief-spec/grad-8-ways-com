@@ -96,7 +96,7 @@ function buildIndexHtml(articles) {
       : '';
     const dateStr = formatDate(a.date);
     return `<article class="blog-card">
-  <a href="${a.slug}.html" class="blog-card-link">
+  <a href="${a.slug}" class="blog-card-link">
     ${coverImg}
     <div class="blog-card-body">
       <h2 class="blog-card-title">${escapeHtml(a.title)}</h2>
@@ -155,7 +155,7 @@ function buildArticleHtml(a) {
   bodyHtml = articleBodyImageSrc(bodyHtml);
   const ogCoverPath = a.cover && !a.cover.startsWith('http') ? a.cover.replace(/^\/images\/blog\//, '/assets/images/blog/') : a.cover;
   const ogImage = a.cover ? (a.cover.startsWith('http') ? a.cover : SITE_BASE + ogCoverPath) : '';
-  const articleUrl = `${SITE_BASE}/blog/${a.slug}.html`;
+  const articleUrl = `${SITE_BASE}/blog/${a.slug}`;
 
   return `<!doctype html>
 <html lang="zh-Hant">
