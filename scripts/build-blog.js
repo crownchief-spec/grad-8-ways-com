@@ -92,7 +92,7 @@ function buildIndexHtml(articles) {
   const cards = sorted.map((a) => {
     const coverSrc = blogImageSrc(a.cover) || escapeHtml(a.cover);
     const coverImg = a.cover
-      ? `<img src="${coverSrc}" alt="${escapeHtml(a.title)}" loading="lazy" class="blog-card-cover" />`
+      ? `<img src="${coverSrc}" alt="${escapeHtml(a.title)}" loading="lazy" decoding="async" class="blog-card-cover" />`
       : '';
     const dateStr = formatDate(a.date);
     return `<article class="blog-card">
@@ -154,6 +154,8 @@ function buildArticleHtml(a) {
   let bodyHtml = a.body && marked ? marked.parse(a.body, { gfm: true }) : escapeHtml(a.body || '').replace(/\n/g, '<br>');
   bodyHtml = articleBodyImageSrc(bodyHtml);
   const ogCoverPath = a.cover && !a.cover.startsWith('http') ? a.cover.replace(/^\/images\/blog\//, '/assets/images/blog/') : a.cover;
+  const timestamp = new Date(a.date);
+  const dateISO = Number.isNaN(timestamp.getTime()) ? '' : timestamp.toISOString().slice(0, 10);
   const ogImage = a.cover ? (a.cover.startsWith('http') ? a.cover : SITE_BASE + ogCoverPath) : '';
   const articleUrl = `${SITE_BASE}/blog/${a.slug}`;
 
@@ -183,7 +185,7 @@ function buildArticleHtml(a) {
         <header class="article-header">
           <p class="kicker"><a href="../blog/">攝影資訊</a></p>
           <h1>${escapeHtml(a.title)}</h1>
-          ${a.date ? `<time class="article-date">${escapeHtml(formatDate(a.date))}</time>` : ''}
+          ${dateISO ? `<time class="article-date" datetime="${dateISO}">${escapeHtml(formatDate(a.date))}</time>` : ''}
         </header>
         <div class="article-body prose">
           ${bodyHtml}

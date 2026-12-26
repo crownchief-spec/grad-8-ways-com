@@ -1,5 +1,9 @@
 {
-  "checkedAt": "2026-09-17T04:56:31.173Z",
-  "pages": 56,
+  "pages": 57,
+  "indexable": 40,
+  "noindex": 17,
+  "uniqueSocialImages": 57,
+  "localLinksAndResources": 1418,
+  "catalogLinksAndResources": 832,
   "failures": []
 }

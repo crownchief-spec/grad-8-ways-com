@@ -5,7 +5,12 @@
     "fetch-icloud": "node scripts/fetch-icloud-photos.js",
     "build:works": "node scripts/build-works.js",
     "build:projects": "node scripts/build-projects.js",
-    "build:blog": "node scripts/build-blog.js"
+    "build:blog": "node scripts/build-blog.js",
+    "seo:build": "python3 scripts/seo.py build",
+    "seo:check": "python3 scripts/seo.py check",
+    "postbuild:blog": "python3 scripts/seo.py build --skip-images",
+    "postbuild:works": "python3 scripts/seo.py build --skip-images",
+    "postbuild:projects": "python3 scripts/seo.py build --skip-images"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

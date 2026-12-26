@@ -1,3 +1,22 @@
 # 舊網址／搜尋引擎截斷 slug → 首頁（亦設有對應靜態頁備援）
 /pages/work/montessori-  /  302
 /pages/work/montessori-/  /  302
+
+# BEGIN SEO redirects
+/pages/graduation-ceremony-pricing /pages/graduation-ceremony#pricing 301
+/pages/graduation-ceremony-pricing.html /pages/graduation-ceremony#pricing 301
+/pages/graduation-ceremony-works /pages/graduation-ceremony-portfolio 301
+/pages/graduation-ceremony-works.html /pages/graduation-ceremony-portfolio 301
+/pages/graduation-photo-features /pages/service-flow-album 301
+/pages/graduation-photo-features.html /pages/service-flow-album 301
+/pages/graduation-photo-plans /pages/service-flow-album 301
+/pages/graduation-photo-plans.html /pages/service-flow-album 301
+/pages/graduation-yearbook /pages/graduation-album 301
+/pages/graduation-yearbook.html /pages/graduation-album 301
+/pages/photographer-experience /pages/experience 301
+/pages/photographer-experience.html /pages/experience 301
+/pages/photography-flow /pages/graduation-photo-guide 301
+/pages/photography-flow.html /pages/graduation-photo-guide 301
+/pages/portfolio /pages/graduation-photo-portfolio 301
+/pages/portfolio.html /pages/graduation-photo-portfolio 301
+# END SEO redirects

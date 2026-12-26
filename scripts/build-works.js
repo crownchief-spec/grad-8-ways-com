@@ -140,7 +140,7 @@ function pathToAbsolute(p) {
 function buildDetailHtml(work) {
   let html = fs.readFileSync(TEMPLATE_PATH, 'utf8');
   const coverPath = (work.cover || '').replace(/^\//, '');
-  const shareUrl = `${SITE_BASE}/pages/work/${work.slug}.html`;
+  const shareUrl = `${SITE_BASE}/pages/work/${work.slug}`;
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedTitle = encodeURIComponent(work.title);
   const metaTitle = work.metaTitle || `幼兒園畢業照攝影 畢業典禮攝影｜${work.title}｜小巴老師｜8-ways.com`;

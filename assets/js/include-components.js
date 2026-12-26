@@ -66,7 +66,7 @@
                 var html = "";
                 three.forEach(function(w) {
                   var slug = w.slug || "";
-                  var href = "/pages/work/" + slug + ".html";
+                  var href = "/pages/work/" + slug;
                   var coverSrc = (w.cover || "").indexOf("/") === 0 ? w.cover : "/" + (w.cover || "");
                   var title = (w.title || "").replace(/</g, "&lt;").replace(/>/g, "&gt;");
                   var excerpt = excerptText(w).replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -92,7 +92,7 @@
                 posts.forEach(function(p) {
                   var li = document.createElement("li");
                   var a = document.createElement("a");
-                  a.href = "/blog/" + (p.slug || "") + ".html";
+                  a.href = "/blog/" + (p.slug || "");
                   a.textContent = p.title || "";
                   li.appendChild(a);
                   list.appendChild(li);
