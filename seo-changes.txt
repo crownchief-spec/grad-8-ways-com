@@ -152,7 +152,8 @@ A	scripts/seo.config.json
 A	scripts/seo.py
 A	scripts/seo_images.py
 M	scripts/verify-static-site.js
+A	seo-changes.txt
 A	seo-checklist.md
 M	seo-maintenance.md
 M	sitemap.xml
-A	seo-changes.txt
+M	templates/work-detail.html
