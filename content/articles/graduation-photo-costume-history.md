@@ -2,6 +2,7 @@
 title: "幼兒園畢業照服裝的歷史、文化演變與現代拍攝風格"
 description: "從學士服起源談起，說明畢業服裝如何成為象徵、台灣幼兒園常見服裝類型、日式歐美與在地風格差異，以及服裝與場景如何搭配出有故事感的畢業照。"
 date: "2025-03-13"
+category: "photo"
 cover: "/images/blog/graduation-photo-costume-history/costume-graduation-gown-group.jpg"
 tags:
   - 幼兒園畢業照
@@ -220,3 +221,4 @@ author: "小巴老師攝影團隊"
 - [路易莎咖啡幼兒園畢業照：學士服、便服與咖啡店外景](/pages/work/louisa-coffee-kindergarten-graduation)
 - [露營畢業照：家庭與師生合照](/pages/work/family-camping-graduation)
 - [自然活潑畢業照攝影風格](/pages/graduation-photo-natural-style)
+- [拍攝前的便服、學士服與主題道具清單](/blog/kindergarten-graduation-photo-props-checklist)

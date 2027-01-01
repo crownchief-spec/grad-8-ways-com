@@ -26,6 +26,11 @@ const BLOG_DIR = path.join(__dirname, '../blog');
 const DATA_DIR = path.join(__dirname, '../assets/data');
 const SITE_BASE = 'https://grad.8-ways.com';
 const LATEST_POSTS_COUNT = 5;
+const BLOG_STYLESHEET = '/assets/css/style.css?v=20270101-graduation-resources';
+const RESOURCE_TOPICS = [
+  { id: 'photo', label: '畢業照拍攝準備' },
+  { id: 'ceremony', label: '畢業典禮規劃' },
+];
 
 function ensureDir(dir) {
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
@@ -73,7 +78,7 @@ function formatDate(dateStr) {
   if (!dateStr) return '';
   const d = new Date(dateStr);
   if (isNaN(d.getTime())) return dateStr;
-  return d.toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' });
+  return d.toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Taipei' });
 }
 
 /** Blog 頁面在 blog/ 目錄下，圖片改為相對路徑 ../assets/images/blog/ 才能正確載入 */
@@ -89,8 +94,16 @@ function articleBodyImageSrc(html) {
 
 function buildIndexHtml(articles) {
   const sorted = [...articles].sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
-  const cards = sorted.map((a) => {
-    const coverSrc = blogImageSrc(a.cover) || escapeHtml(a.cover);
+  const groups = RESOURCE_TOPICS.map((topic) => ({
+    ...topic,
+    articles: sorted.filter((article) => article.category === topic.id),
+  }));
+  const uncategorized = sorted.filter((article) => !RESOURCE_TOPICS.some((topic) => topic.id === article.category));
+  if (uncategorized.length) {
+    groups.push({ id: 'other', label: '其他攝影資訊', articles: uncategorized });
+  }
+  const renderCard = (a) => {
+    const coverSrc = escapeHtml(blogImageSrc(a.cover));
     const coverImg = a.cover
       ? `<img src="${coverSrc}" alt="${escapeHtml(a.title)}" loading="lazy" decoding="async" class="blog-card-cover" />`
       : '';
@@ -99,14 +112,23 @@ function buildIndexHtml(articles) {
   <a href="${a.slug}" class="blog-card-link">
     ${coverImg}
     <div class="blog-card-body">
-      <h2 class="blog-card-title">${escapeHtml(a.title)}</h2>
+      <h3 class="blog-card-title">${escapeHtml(a.title)}</h3>
       ${dateStr ? `<time class="blog-card-date">${escapeHtml(dateStr)}</time>` : ''}
       ${a.description ? `<p class="blog-card-excerpt">${escapeHtml(a.description)}</p>` : ''}
       <span class="blog-card-cta">閱讀全文</span>
     </div>
   </a>
 </article>`;
-  }).join('\n');
+  };
+  const topics = groups.filter((group) => group.articles.length);
+  const topicLinks = topics.map(({ id, label }) => `<a href="#${id}">${label}</a>`).join('\n          ');
+  const sections = topics.map(({ id, label, articles: entries }) => `
+        <section class="blog-topic" id="${id}" aria-labelledby="${id}-title">
+          <h2 id="${id}-title">${label}</h2>
+          <div class="blog-list">
+            ${entries.map(renderCard).join('\n')}
+          </div>
+        </section>`).join('\n');
 
   return `<!doctype html>
 <html lang="zh-Hant">
@@ -123,7 +145,7 @@ function buildIndexHtml(articles) {
   <meta property="og:url" content="${SITE_BASE}/blog/" />
   <meta property="og:locale" content="zh_TW" />
   <meta name="robots" content="index, follow" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="${BLOG_STYLESHEET}" />
 </head>
 <body>
   <div id="site-header-placeholder"></div>
@@ -132,11 +154,11 @@ function buildIndexHtml(articles) {
       <div class="container container--articles">
         <p class="kicker">攝影資訊</p>
         <h1>畢業攝影資訊分享</h1>
-        <p class="intro-desc">幼兒園畢業照攝影、畢業典禮攝影與拍攝規劃相關的專業資訊與經驗分享。</p>
-        <p class="intro-desc">在這裡整理與幼兒園畢業照、畢業典禮攝影、服裝規劃、拍攝流程與活動設計相關的文章內容，提供學校與家長在規劃畢業拍攝時參考。</p>
-        <div class="blog-list">
-          ${cards}
-        </div>
+        <p class="intro-desc">給幼兒園老師、園方與家長的道具清單、拍攝分工、典禮流程表與攝錄準備。</p>
+        <nav class="blog-topic-nav" aria-label="文章主題">
+          ${topicLinks}
+        </nav>
+        ${sections.trimStart()}
         <div class="actions actions--articles" style="margin-top:24px">
           <a class="btn ghost" href="../index.html">回首頁</a>
         </div>
@@ -156,6 +178,7 @@ function buildArticleHtml(a) {
   const ogCoverPath = a.cover && !a.cover.startsWith('http') ? a.cover.replace(/^\/images\/blog\//, '/assets/images/blog/') : a.cover;
   const timestamp = new Date(a.date);
   const dateISO = Number.isNaN(timestamp.getTime()) ? '' : timestamp.toISOString().slice(0, 10);
+  const updated = /^\d{4}-\d{2}-\d{2}$/.test(a.updated || '') ? a.updated : '';
   const ogImage = a.cover ? (a.cover.startsWith('http') ? a.cover : SITE_BASE + ogCoverPath) : '';
   const articleUrl = `${SITE_BASE}/blog/${a.slug}`;
 
@@ -175,7 +198,7 @@ function buildArticleHtml(a) {
   ${ogImage ? `<meta property="og:image" content="${escapeHtml(ogImage)}" />` : ''}
   <meta property="og:locale" content="zh_TW" />
   <meta name="robots" content="index, follow" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="${BLOG_STYLESHEET}" />
 </head>
 <body>
   <div id="site-header-placeholder"></div>
@@ -185,7 +208,9 @@ function buildArticleHtml(a) {
         <header class="article-header">
           <p class="kicker"><a href="../blog/">攝影資訊</a></p>
           <h1>${escapeHtml(a.title)}</h1>
-          ${dateISO ? `<time class="article-date" datetime="${dateISO}">${escapeHtml(formatDate(a.date))}</time>` : ''}
+          ${a.author ? `<p class="article-byline">${escapeHtml(a.author)}</p>` : ''}
+          ${dateISO ? `<time class="article-date" datetime="${dateISO}">發布於 ${escapeHtml(formatDate(a.date))}</time>` : ''}${updated ? `
+          <time class="article-date article-updated" datetime="${updated}">更新於 ${escapeHtml(formatDate(updated))}</time>` : ''}
         </header>
         <div class="article-body prose">
           ${bodyHtml}

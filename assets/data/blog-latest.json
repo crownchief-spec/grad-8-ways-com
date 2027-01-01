@@ -1,19 +1,29 @@
 {
   "posts": [
     {
-      "title": "幼兒園畢業照服裝的歷史、文化演變與現代拍攝風格",
-      "excerpt": "從學士服起源談起，說明畢業服裝如何成為象徵、台灣幼兒園常見服裝類型、日式歐美與在地風格差異，以及服裝與場景如何搭配出有故事感的畢業照。",
-      "slug": "graduation-photo-costume-history"
+      "title": "幼兒園畢業典禮攝影錄影配合清單｜音控、機位與舞台動線",
+      "excerpt": "畢業典禮攝影錄影前先對流程、試收音、畫機位與家長動線。附舞台提示、臨時異動、典禮前彩排與園方交接清單。",
+      "slug": "kindergarten-graduation-ceremony-camera-audio-checklist"
     },
     {
-      "title": "幼兒園畢業典禮流程設計、創意遊戲與感動橋段規劃",
-      "excerpt": "給幼兒園老師與學校企劃的畢業典禮規劃指南：常見流程、節奏掌控、感動橋段、親子遊戲、舞台設計與攝影紀錄配合要點。",
-      "slug": "kindergarten-graduation-ceremony-ideas"
+      "title": "幼兒園畢業典禮流程範例｜60、90、120 分鐘流程表",
+      "excerpt": "可直接套用的幼兒園畢業典禮 60、90、120 分鐘流程表，包含進場、頒發證書、謝師、親子互動、合照與轉場安排。",
+      "slug": "kindergarten-graduation-ceremony-timeline-examples"
     },
     {
-      "title": "台灣幼兒園畢業照攝影服務的常見方案、規格與選擇比較",
-      "excerpt": "從家長與學校角度整理台灣幼兒園畢業照攝影的服務類型、拍攝規格、方案差異、價格因素與挑選要點，幫助園所做出適合的決策。",
-      "slug": "taiwan-kindergarten-graduation-photo-guide"
+      "title": "幼兒園班級大合照怎麼排？混齡班、服裝與人數規劃",
+      "excerpt": "依畢業生與共同入鏡人數排幼兒園班級大合照，說明混齡班服裝規則、帶隊與清點分工，附 30 分鐘流程範例。",
+      "slug": "kindergarten-graduation-group-photo-mixed-age"
+    },
+    {
+      "title": "小朋友畢業照怎麼拍得自然？個人與小組動作引導",
+      "excerpt": "幼兒園畢業照的自然表情怎麼引導？用孩子聽得懂的小任務，搭配個人、小組拍攝口令，以及老師可在現場做的配合。",
+      "slug": "kindergarten-graduation-photo-natural-poses"
+    },
+    {
+      "title": "幼兒園畢業照道具清單｜便服、學士服與露營主題",
+      "excerpt": "幼兒園畢業照要帶哪些道具？按便服、學士服與露營主題分工，附園方與家長可直接轉貼的準備清單。",
+      "slug": "kindergarten-graduation-photo-props-checklist"
     }
   ]
 }

@@ -168,6 +168,13 @@ def structured_data(file, page, text):
         match = re.search(r'<time\b[^>]*datetime=["\'](\d{4}-\d{2}-\d{2})["\']', text)
         if match:
             schema[0]["datePublished"] = match[1]
+        updated = re.search(r'<time\b[^>]*class="[^"]*\barticle-updated\b[^"]*"[^>]*datetime="(\d{4}-\d{2}-\d{2})"', text)
+        if updated:
+            schema[0]["dateModified"] = updated[1]
+        byline = re.search(r'<p class="article-byline">(.*?)</p>', text)
+        if byline:
+            schema[0]["author"] = {"@type": "Organization", "@id": SITE + "/#organization", "name": plain(byline[1]), "url": SITE + "/"}
+        schema[0]["image"] = SITE + (page.get("heroImage") or page["ogImage"])
         if page.get("heroImage"):
             schema.append({"@context": "https://schema.org", "@type": "ImageObject",
                            "contentUrl": SITE + page["heroImage"], "name": page["ogAlt"], "representativeOfPage": True})

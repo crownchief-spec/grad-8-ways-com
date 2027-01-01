@@ -30,7 +30,7 @@
     },
     "blog/index.html": {
       "title": "畢業攝影資訊分享｜小巴老師攝影團隊",
-      "description": "幼兒園畢業照攝影、畢業典禮攝影與拍攝規劃相關的專業資訊與經驗分享。",
+      "description": "給園方、老師和家長的幼兒園畢業照及畢業典禮資源，包含道具清單、拍攝分工、雨備、典禮流程表與攝影錄影音控準備。",
       "canonical": "/blog/",
       "heroImage": "",
       "ogImage": "/assets/images/og/blog-directory.jpg",
@@ -39,6 +39,19 @@
       "schemaType": "CollectionPage",
       "noindex": false,
       "todo": "無獨立首屏主照，目前使用同主題資產或專屬品牌卡。"
+    },
+    "blog/kindergarten-graduation-ceremony-camera-audio-checklist.html": {
+      "title": "幼兒園畢業典禮攝影錄影配合清單｜音控、機位與舞台動線｜小巴老師攝影團隊",
+      "description": "畢業典禮攝影錄影前先對流程、試收音、畫機位與家長動線。附舞台提示、臨時異動、典禮前彩排與園方交接清單。",
+      "canonical": "/blog/kindergarten-graduation-ceremony-camera-audio-checklist",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-ceremony-camera-audio-checklist.jpg",
+      "ogSource": "",
+      "ogAlt": "幼兒園畢業典禮攝影錄影配合清單｜音控、機位與舞台動線",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
     },
     "blog/kindergarten-graduation-ceremony-ideas.html": {
       "title": "幼兒園畢業典禮流程設計、創意遊戲與感動橋段規劃｜小巴老師攝影團隊",
@@ -51,6 +64,71 @@
       "schemaType": "BlogPosting",
       "noindex": false,
       "parent": "/blog/"
+    },
+    "blog/kindergarten-graduation-ceremony-timeline-examples.html": {
+      "title": "幼兒園畢業典禮流程範例｜60、90、120 分鐘流程表｜小巴老師攝影團隊",
+      "description": "可直接套用的幼兒園畢業典禮 60、90、120 分鐘流程表，包含進場、頒發證書、謝師、親子互動、合照與轉場安排。",
+      "canonical": "/blog/kindergarten-graduation-ceremony-timeline-examples",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-ceremony-timeline-examples.jpg",
+      "ogSource": "",
+      "ogAlt": "幼兒園畢業典禮流程範例｜60、90、120 分鐘流程表",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
+    },
+    "blog/kindergarten-graduation-group-photo-mixed-age.html": {
+      "title": "幼兒園班級大合照怎麼排？混齡班、服裝與人數規劃｜小巴老師攝影團隊",
+      "description": "依畢業生與共同入鏡人數排幼兒園班級大合照，說明混齡班服裝規則、帶隊與清點分工，附 30 分鐘流程範例。",
+      "canonical": "/blog/kindergarten-graduation-group-photo-mixed-age",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-group-photo-mixed-age.jpg",
+      "ogSource": "",
+      "ogAlt": "幼兒園班級大合照怎麼排？混齡班、服裝與人數規劃",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
+    },
+    "blog/kindergarten-graduation-photo-natural-poses.html": {
+      "title": "小朋友畢業照怎麼拍得自然？個人與小組動作引導｜小巴老師攝影團隊",
+      "description": "幼兒園畢業照的自然表情怎麼引導？用孩子聽得懂的小任務，搭配個人、小組拍攝口令，以及老師可在現場做的配合。",
+      "canonical": "/blog/kindergarten-graduation-photo-natural-poses",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-photo-natural-poses.jpg",
+      "ogSource": "",
+      "ogAlt": "小朋友畢業照怎麼拍得自然？個人與小組動作引導",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
+    },
+    "blog/kindergarten-graduation-photo-props-checklist.html": {
+      "title": "幼兒園畢業照道具清單｜便服、學士服與露營主題｜小巴老師攝影團隊",
+      "description": "幼兒園畢業照要帶哪些道具？按便服、學士服與露營主題分工，附園方與家長可直接轉貼的準備清單。",
+      "canonical": "/blog/kindergarten-graduation-photo-props-checklist",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-photo-props-checklist.jpg",
+      "ogSource": "",
+      "ogAlt": "幼兒園畢業照道具清單｜便服、學士服與露營主題",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
+    },
+    "blog/kindergarten-graduation-photo-shoot-day-plan.html": {
+      "title": "幼兒園畢業照拍攝日流程表｜換場、雨備與老師家長分工｜小巴老師攝影團隊",
+      "description": "幼兒園畢業照拍攝日怎麼排？用試算整理人數、時段、場景與雨備，附老師與家長現場分工、待補拍紀錄及可複製流程表。",
+      "canonical": "/blog/kindergarten-graduation-photo-shoot-day-plan",
+      "heroImage": "",
+      "ogImage": "/assets/images/og/blog-kindergarten-graduation-photo-shoot-day-plan.jpg",
+      "ogSource": "",
+      "ogAlt": "幼兒園畢業照拍攝日流程表｜換場、雨備與老師家長分工",
+      "schemaType": "BlogPosting",
+      "noindex": false,
+      "parent": "/blog/",
+      "faq": true
     },
     "blog/taiwan-kindergarten-graduation-photo-guide.html": {
       "title": "台灣幼兒園畢業照攝影服務的常見方案、規格與選擇比較｜小巴老師攝影團隊",

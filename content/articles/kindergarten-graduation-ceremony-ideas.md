@@ -2,6 +2,7 @@
 title: "幼兒園畢業典禮流程設計、創意遊戲與感動橋段規劃"
 description: "給幼兒園老師與學校企劃的畢業典禮規劃指南：常見流程、節奏掌控、感動橋段、親子遊戲、舞台設計與攝影紀錄配合要點。"
 date: "2025-03-13"
+category: "ceremony"
 cover: "/images/blog/kindergarten-graduation-ceremony-ideas/ceremony-certificate.jpg"
 tags:
   - 幼兒園畢業典禮
@@ -234,3 +235,4 @@ author: "小巴老師攝影團隊"
 - [畢業典禮紀錄與影片作品](/pages/graduation-ceremony-portfolio)
 - [畢業典禮拍攝流程與注意事項](/pages/graduation-ceremony-guide)
 - [畢業典禮攝影服務](/pages/graduation-ceremony)
+- [直接套用 60、90、120 分鐘畢業典禮流程表](/blog/kindergarten-graduation-ceremony-timeline-examples)
