@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "photo"
-cover: "/assets/images/og/blog-kindergarten-graduation-group-photo-mixed-age.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-group-photo-mixed-age.jpg"
 ---
 
 安排幼兒園班級大合照時，先分開填「畢業生人數」和「全體入鏡人數」，再確認每班的合照服裝與帶隊老師。小巴老師攝影團隊的一般畢業班，每班大合照最多安排兩套服裝。混齡班若有中、小班非畢業生共同入鏡，每班安排一套服裝大合照。

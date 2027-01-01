@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "ceremony"
-cover: "/assets/images/og/blog-kindergarten-graduation-ceremony-timeline-examples.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-ceremony-timeline-examples.jpg"
 ---
 
 幼兒園畢業典禮若以進場、頒證和謝師為主，可參考 60 分鐘表。想加入簡短演出與親子互動，可用 90 分鐘表。多班或有分班演出、親子活動時，可先用 120 分鐘表估算。三份都從主持開場起算，包含台上流程、合照與現場緩衝。報到與事前彩排請另排。

@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "ceremony"
-cover: "/assets/images/og/blog-kindergarten-graduation-ceremony-camera-audio-checklist.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-ceremony-camera-audio-checklist.jpg"
 ---
 
 畢業典禮攝影錄影前，園方先把最終流程表、場地圖、音控窗口和必拍段落交給攝影團隊。彩排時一起試主持麥克風、音樂、上台下台動線與拍攝視線。家長席和接送路線要提早標出，讓孩子上台、家長觀看和攝影作業各有空間。

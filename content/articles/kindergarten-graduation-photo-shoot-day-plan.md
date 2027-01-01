@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "photo"
-cover: "/assets/images/og/blog-kindergarten-graduation-photo-shoot-day-plan.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-photo-shoot-day-plan.jpg"
 ---
 
 幼兒園畢業照拍攝當天，先排需要全班到齊的合照，再接小組照和個人照。每段填上場地、服裝、人數、負責人及雨天替代地點。園方或家長代表要先指定一位現場負責人，依名單逐一確認每位學生、每一組的應拍項目是否完成。

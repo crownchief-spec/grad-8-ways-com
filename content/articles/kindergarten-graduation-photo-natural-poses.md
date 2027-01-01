@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "photo"
-cover: "/assets/images/og/blog-kindergarten-graduation-photo-natural-poses.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-photo-natural-poses.jpg"
 ---
 
 想讓小朋友的畢業照拍得自然，可以請孩子做一件熟悉的小事，例如把童書翻到喜歡的那頁，或和旁邊同學一起揮手。一回合給一個清楚的動作，等孩子完成後再給下一個口令。孩子有自己的表情節奏，先拍安靜、自在的樣子也很好。

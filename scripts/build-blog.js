@@ -109,8 +109,8 @@ function buildIndexHtml(articles) {
       : '';
     const dateStr = formatDate(a.date);
     return `<article class="blog-card">
-  <a href="${a.slug}" class="blog-card-link">
-    ${coverImg}
+  <a href="${a.slug}" class="blog-card-link">${coverImg ? `
+    ${coverImg}` : ''}
     <div class="blog-card-body">
       <h3 class="blog-card-title">${escapeHtml(a.title)}</h3>
       ${dateStr ? `<time class="blog-card-date">${escapeHtml(dateStr)}</time>` : ''}
@@ -175,11 +175,11 @@ function buildIndexHtml(articles) {
 function buildArticleHtml(a) {
   let bodyHtml = a.body && marked ? marked.parse(a.body, { gfm: true }) : escapeHtml(a.body || '').replace(/\n/g, '<br>');
   bodyHtml = articleBodyImageSrc(bodyHtml);
-  const ogCoverPath = a.cover && !a.cover.startsWith('http') ? a.cover.replace(/^\/images\/blog\//, '/assets/images/blog/') : a.cover;
+  const socialImage = a.socialImage || a.cover;
+  const ogImage = socialImage ? new URL(socialImage.replace(/^\/images\/blog\//, '/assets/images/blog/'), SITE_BASE).href : '';
   const timestamp = new Date(a.date);
   const dateISO = Number.isNaN(timestamp.getTime()) ? '' : timestamp.toISOString().slice(0, 10);
   const updated = /^\d{4}-\d{2}-\d{2}$/.test(a.updated || '') ? a.updated : '';
-  const ogImage = a.cover ? (a.cover.startsWith('http') ? a.cover : SITE_BASE + ogCoverPath) : '';
   const articleUrl = `${SITE_BASE}/blog/${a.slug}`;
 
   return `<!doctype html>

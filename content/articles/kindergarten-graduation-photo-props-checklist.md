@@ -5,7 +5,7 @@ date: "2027-01-01"
 updated: "2027-01-01"
 author: "小巴老師攝影團隊"
 category: "photo"
-cover: "/assets/images/og/blog-kindergarten-graduation-photo-props-checklist.jpg"
+socialImage: "/assets/images/og/blog-kindergarten-graduation-photo-props-checklist.jpg"
 ---
 
 幼兒園畢業照道具先從孩子平常會用、拿得穩的東西挑。便服照一人一件小物就夠，學士服先備齊帽、袍與證書道具，露營主題用園方能共用的地墊、提燈或小旗分出場景。先看園方和攝影團隊已有什麼，再決定是否請家長自備。
